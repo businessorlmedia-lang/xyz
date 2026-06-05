@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay Restaurants</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="wazwan-shell">
+      <header class="site-header">
+        <div class="page-shell nav-row">
+          <div>
+            <span class="brand-mark">WazwanWay</span>
+            <span class="brand-sub">A Product By ORL Media</span>
+          </div>
+          <nav class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./dishes.html">Dishes</a>
+            <a class="is-active" href="./restaurants.html">Restaurants</a>
+          </nav>
+        </div>
+      </header>
+
+      <section class="place-hero">
+        <div>
+          <span class="place-eyebrow">Eat By Place</span>
+          <h1>Find the right Wazwan table for each stop in Kashmir.</h1>
+          <p>
+            This page groups restaurants by destination so travelers can move from Srinagar to
+            Gulmarg, Pahalgam, and Sonamarg without losing track of the best places to try Wazwan.
+          </p>
+        </div>
+
+        <div class="jump-grid">
+          <a class="jump-card" href="#srinagar">
+            <strong>Srinagar</strong>
+            <span>Heritage dining rooms, city classics, and the deepest Wazwan bench.</span>
+          </a>
+          <a class="jump-card" href="#gulmarg">
+            <strong>Gulmarg</strong>
+            <span>Scenic resort dining with mountain views and comforting Kashmiri plates.</span>
+          </a>
+          <a class="jump-card" href="#pahalgam">
+            <strong>Pahalgam</strong>
+            <span>Main market stops for hearty curries after a day in the valley.</span>
+          </a>
+          <a class="jump-card" href="#sonamarg">
+            <strong>Sonamarg</strong>
+            <span>Traveler-friendly restaurants near glacier routes and alpine viewpoints.</span>
+          </a>
+        </div>
+      </section>
+
+      <main class="places-wrap" data-restaurant-sections></main>
+
+      <div class="page-shell" style="padding-bottom: 4rem;">
+        <a href="./index.html" class="wazwan-btn-primary">Back to Home</a>
+      </div>
+
+      <footer class="footer">
+        <div class="page-shell footer-row">
+          <div>WazwanWay restaurants mirror</div>
+          <div>Static version of the current restaurants experience.</div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal>X</button>
+        <img class="modal-image" data-modal-image src="" alt="">
+        <div class="modal-body">
+          <div class="card-meta" data-modal-badges></div>
+          <h3 data-modal-title></h3>
+          <p class="modal-copy" data-modal-summary></p>
+          <div class="modal-grid" data-modal-boxes></div>
+          <div class="modal-actions" data-modal-actions></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

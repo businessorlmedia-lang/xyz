@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay Dishes</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="wazwan-shell">
+      <header class="site-header">
+        <div class="page-shell nav-row">
+          <div>
+            <span class="brand-mark">WazwanWay</span>
+            <span class="brand-sub">A Product By ORL Media</span>
+          </div>
+          <nav class="nav-links">
+            <a href="./index.html">Home</a>
+            <a class="is-active" href="./dishes.html">Dishes</a>
+            <a href="./restaurants.html">Restaurants</a>
+          </nav>
+        </div>
+      </header>
+
+      <section class="place-hero">
+        <div>
+          <span class="place-eyebrow">The Wazwan</span>
+          <h1>Signature dishes from Kashmir's ceremonial table.</h1>
+          <p>
+            Explore the core dishes of Wazwan, from iconic meat courses to rich gravies and
+            celebratory classics, all presented in the same editorial style as the current app.
+          </p>
+        </div>
+
+        <div class="jump-grid">
+          <div class="jump-card">
+            <strong>Filter by Category</strong>
+            <span>Use Wazwan, Street Food, Budget Eats, or Luxury Dining to narrow the list.</span>
+          </div>
+          <div class="jump-card">
+            <strong>Search by Name</strong>
+            <span>Search by dish name, description, or style to jump directly to a favorite.</span>
+          </div>
+          <div class="jump-card">
+            <strong>Spot the Classics</strong>
+            <span>Rogan Josh, Gushtaba, Rista, and Tabak Maaz are your essential starting points.</span>
+          </div>
+          <div class="jump-card">
+            <strong>Match Your Taste</strong>
+            <span>Look for food type, spice level, and price range before planning the meal.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="places-wrap" style="padding-top: 0;">
+        <div class="place-section" style="border-top: 0; padding-top: 0;">
+          <div class="place-head">
+            <div>
+              <span class="place-eyebrow">Browse Dishes</span>
+              <h2>Filter the Wazwan spread</h2>
+            </div>
+            <p>Choose a category, food type, or budget keyword to refine the list below.</p>
+          </div>
+
+          <div class="dishes-toolbar">
+            <select data-filter-category>
+              <option value="">All categories</option>
+              <option value="Wazwan">Wazwan</option>
+              <option value="Street Food">Street Food</option>
+              <option value="Budget Eats">Budget Eats</option>
+              <option value="Luxury Dining">Luxury Dining</option>
+            </select>
+            <select data-filter-foodtype>
+              <option value="">All food types</option>
+              <option value="Veg">Veg</option>
+              <option value="Non-veg">Non-veg</option>
+            </select>
+            <input data-filter-budget placeholder="Budget keyword, e.g. 450 or INR">
+          </div>
+
+          <div class="dishes-grid" data-dishes-grid></div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="page-shell footer-row">
+          <div>WazwanWay dishes mirror</div>
+          <div>Static version of the current dishes experience.</div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal>X</button>
+        <img class="modal-image" data-modal-image src="" alt="">
+        <div class="modal-body">
+          <div class="card-meta" data-modal-badges></div>
+          <h3 data-modal-title></h3>
+          <p class="modal-copy" data-modal-summary></p>
+          <div class="modal-grid" data-modal-boxes></div>
+          <div class="modal-actions" data-modal-actions></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

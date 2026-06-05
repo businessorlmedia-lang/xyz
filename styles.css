@@ -1,0 +1,824 @@
+:root {
+  color-scheme: light;
+  --saffron: #c8860a;
+  --saffron-light: #f5d08a;
+  --saffron-pale: #fdf5e0;
+  --crimson: #8b1a2e;
+  --crimson-light: #c0455a;
+  --walnut: #3a2a1a;
+  --walnut-mid: #6b4c2a;
+  --cream: #faf6ee;
+  --cream-dark: #efe8d5;
+  --smoke: #f7f3ec;
+  --muted: #7a6555;
+  --border: rgba(58, 42, 26, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--walnut);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.wazwan-shell {
+  background: var(--cream);
+  color: var(--walnut);
+  min-height: 100vh;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid rgba(58, 42, 26, 0.08);
+  background: rgba(250, 246, 238, 0.88);
+  backdrop-filter: blur(16px);
+}
+
+.page-shell {
+  width: min(1280px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 0;
+}
+
+.brand-mark {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand-sub {
+  display: block;
+  margin-top: 4px;
+  color: var(--saffron);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+  color: var(--crimson);
+}
+
+.wazwan-hero-grid {
+  position: relative;
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+  min-height: calc(100vh - 74px);
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+}
+
+.wazwan-hero-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 100%, rgba(200, 134, 10, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 20% 20%, rgba(139, 26, 46, 0.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.wazwan-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%233A2A1A' fill-opacity='1'%3E%3Cpath d='M40 0 L80 40 L40 80 L0 40Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+  pointer-events: none;
+}
+
+.wazwan-badge,
+.place-eyebrow,
+.wazwan-tag {
+  display: inline-block;
+  color: var(--saffron);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.wazwan-badge {
+  border: 1px solid var(--saffron-light);
+  background: rgba(245, 208, 138, 0.15);
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+}
+
+.wazwan-hero-title {
+  margin: 0;
+  font-size: clamp(3.3rem, 8vw, 6.4rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+}
+
+.wazwan-hero-title em {
+  color: var(--crimson);
+  font-style: italic;
+}
+
+.wazwan-hero-sub {
+  max-width: 42rem;
+  font-size: clamp(1.1rem, 2.4vw, 1.42rem);
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 2rem;
+}
+
+.wazwan-btn-primary,
+.restaurant-map-link,
+.button-like {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  padding: 0.9rem 1.35rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.wazwan-btn-primary:hover,
+.restaurant-map-link:hover,
+.button-like:hover {
+  transform: translateY(-1px);
+}
+
+.wazwan-btn-primary {
+  background: var(--crimson);
+  color: #fff;
+}
+
+.wazwan-btn-primary:hover {
+  background: var(--crimson-light);
+}
+
+.wazwan-btn-ghost {
+  color: var(--walnut-mid);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.wazwan-btn-ghost:hover {
+  color: var(--crimson);
+}
+
+.wazwan-intro-strip {
+  background: var(--crimson);
+  padding: 3.5rem 2rem;
+  text-align: center;
+}
+
+.wazwan-intro-strip p {
+  max-width: 54rem;
+  margin: 0 auto;
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.92);
+  font-style: italic;
+}
+
+.wazwan-intro-strip strong {
+  color: var(--saffron-light);
+  font-style: normal;
+}
+
+.wazwan-section-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.wazwan-section-header h2 {
+  margin: 0.8rem 0 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.wazwan-section-header p {
+  max-width: 40rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.section-y {
+  padding: 6rem 0;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-home-dishes {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.wazwan-dish-card,
+.wazwan-restaurant-card,
+.wazwan-tip-card,
+.restaurant-place-card,
+.info-panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 16px 48px rgba(58, 42, 26, 0.06);
+}
+
+.wazwan-dish-card:hover,
+.wazwan-restaurant-card:hover,
+.restaurant-place-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 52px rgba(58, 42, 26, 0.1);
+}
+
+.wazwan-dish-card img,
+.dish-cover {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  margin: 0.5rem 0 0;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.card-copy {
+  margin: 0.75rem 0 0;
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.inline-badge,
+.place-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  background: var(--smoke);
+  border: 1px solid var(--border);
+  color: var(--walnut-mid);
+  font-size: 0.78rem;
+}
+
+.home-restaurant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.wazwan-restaurant-card {
+  padding: 2rem 2.2rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.5rem;
+}
+
+.ww-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  border: 1px solid var(--saffron-light);
+  background: var(--saffron-pale);
+  color: var(--crimson);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.restaurant-heading {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.restaurant-heading h3 {
+  margin: 0;
+  font-size: 1.95rem;
+}
+
+.restaurant-heading p,
+.restaurant-copy,
+.restaurant-submeta,
+.restaurant-desc,
+.restaurant-quote {
+  color: var(--muted);
+  line-height: 1.72;
+}
+
+.homepage-restaurant-link:hover {
+  color: var(--crimson);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.right-meta {
+  text-align: right;
+}
+
+.right-meta .meta-line {
+  margin-bottom: 0.45rem;
+  color: var(--walnut-mid);
+  font-size: 0.92rem;
+}
+
+.wazwan-quote {
+  background: var(--walnut);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.wazwan-quote p {
+  max-width: 44rem;
+  margin: 0 auto 1.5rem;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+}
+
+.wazwan-quote span {
+  color: var(--saffron);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.wazwan-tip-card {
+  padding: 2rem;
+}
+
+.tip-number {
+  color: var(--saffron-light);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.tip-title {
+  margin: 1rem 0 0;
+  font-size: 1.6rem;
+}
+
+.tip-copy {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.plan-strip {
+  background: #fff;
+  padding: 3rem 0;
+}
+
+.plan-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  padding: 2rem;
+}
+
+.plan-panel h2 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.plan-panel p {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.place-hero {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 6rem 0 3rem;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: end;
+}
+
+.place-hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.8rem, 5vw, 4.6rem);
+  line-height: 1.05;
+}
+
+.place-hero p {
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.jump-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.jump-card {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.2rem;
+  box-shadow: 0 18px 48px rgba(58, 42, 26, 0.08);
+}
+
+.jump-card strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 1.15rem;
+}
+
+.jump-card span {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.places-wrap {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 1rem 0 5rem;
+}
+
+.place-section {
+  padding: 2.25rem 0 2.8rem;
+  border-top: 1px solid var(--border);
+}
+
+.place-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.place-head h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.place-head p {
+  max-width: 520px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.restaurant-grid-luxury {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+
+.restaurant-place-card {
+  padding: 1.35rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.restaurant-cover {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: var(--cream-dark);
+}
+
+.restaurant-meta {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.restaurant-place-card h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.restaurant-rating {
+  color: var(--crimson);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.restaurant-highlights {
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+  color: var(--muted);
+  line-height: 1.65;
+  font-size: 0.94rem;
+}
+
+.restaurant-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.restaurant-map-link {
+  border: 1px solid rgba(139, 26, 46, 0.2);
+  background: rgba(139, 26, 46, 0.06);
+  color: var(--crimson);
+}
+
+.dishes-toolbar {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 1.25rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 16px 44px rgba(58, 42, 26, 0.06);
+}
+
+.dishes-toolbar input,
+.dishes-toolbar select {
+  border: 1px solid var(--border);
+  background: #fff;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  outline: none;
+}
+
+.dishes-grid {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.restaurants-empty,
+.loading-copy {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.footer {
+  border-top: 1px solid rgba(58, 42, 26, 0.08);
+  padding: 2rem 0 2.4rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(30, 22, 18, 0.62);
+  z-index: 60;
+}
+
+.modal.is-open {
+  display: flex;
+}
+
+.modal-panel {
+  position: relative;
+  width: min(820px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(30, 22, 18, 0.28);
+}
+
+.modal-close {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--walnut);
+  cursor: pointer;
+}
+
+.modal-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.modal-body {
+  padding: 1.8rem;
+}
+
+.modal-body h3 {
+  margin: 0.6rem 0 0;
+  font-size: 2.2rem;
+}
+
+.modal-copy {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.modal-box {
+  padding: 1rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: rgba(250, 246, 238, 0.72);
+}
+
+.modal-box h4 {
+  margin: 0 0 0.5rem;
+  color: var(--saffron);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.modal-box p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@media (max-width: 1100px) {
+  .grid-home-dishes,
+  .dishes-grid,
+  .tips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .wazwan-hero-grid,
+  .place-hero,
+  .wazwan-restaurant-card,
+  .plan-panel,
+  .place-head,
+  .modal-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .jump-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .right-meta {
+    text-align: left;
+  }
+
+  .dishes-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .nav-row,
+  .footer-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .grid-home-dishes,
+  .dishes-grid,
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-y {
+    padding: 4.5rem 0;
+  }
+
+  .place-hero,
+  .wazwan-hero-grid {
+    padding-top: 4rem;
+  }
+
+  .wazwan-hero-title,
+  .place-hero h1 {
+    font-size: 2.85rem;
+  }
+}

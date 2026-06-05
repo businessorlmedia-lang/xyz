@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WazwanWay</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="wazwan-shell">
+      <header class="site-header">
+        <div class="page-shell nav-row">
+          <div>
+            <span class="brand-mark">WazwanWay</span>
+            <span class="brand-sub">A Product By ORL Media</span>
+          </div>
+          <nav class="nav-links">
+            <a class="is-active" href="./index.html">Home</a>
+            <a href="./dishes.html">Dishes</a>
+            <a href="./restaurants.html">Restaurants</a>
+          </nav>
+        </div>
+      </header>
+
+      <section class="page-shell wazwan-hero-grid">
+        <div class="wazwan-pattern"></div>
+
+        <div style="position: relative; z-index: 1; max-width: 56rem; text-align: center; margin: 0 auto;">
+          <div class="wazwan-badge">Kashmir's definitive feast guide</div>
+          <h1 class="wazwan-hero-title" style="margin-top: 2rem;">
+            The <em>Royal</em><br>
+            Table of Kashmir
+          </h1>
+          <p class="wazwan-hero-sub" style="margin: 1.5rem auto 0;">
+            Wazwan is not just a meal. It is a ceremony of tradition, hospitality, storytelling,
+            and unforgettable dishes carried from the kitchens of Kashmir to the traveler's table.
+          </p>
+
+          <div class="hero-actions" style="justify-content: center;">
+            <a href="./restaurants.html" class="wazwan-btn-primary">Explore Restaurants</a>
+            <a href="#dishes" class="wazwan-btn-ghost">Discover the Dishes -&gt;</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="wazwan-intro-strip">
+        <p>
+          Prepared by the <strong>Waza</strong>, Kashmir's master chefs, the Wazwan feast can span
+          <strong>dozens of dishes</strong> cooked with patience, ceremony, saffron, dry ginger,
+          and the soul of the valley.
+        </p>
+      </div>
+
+      <section id="dishes" class="page-shell section-y">
+        <div class="wazwan-section-header">
+          <span class="wazwan-tag">The Courses</span>
+          <h2>Signature Wazwan Dishes</h2>
+          <p>A journey through the dishes that define Kashmir's grandest culinary tradition.</p>
+        </div>
+        <div class="grid grid-home-dishes" data-home-dishes></div>
+      </section>
+
+      <section id="restaurants" style="background: var(--smoke);" class="section-y">
+        <div class="page-shell">
+          <div class="wazwan-section-header">
+            <span class="wazwan-tag">Where To Eat</span>
+            <h2>The Finest Wazwan Restaurants</h2>
+            <p>Curated from Residency Road, Dal Lake, and Srinagar's best-known dining rooms.</p>
+          </div>
+          <div class="home-restaurant-list" data-home-restaurants></div>
+        </div>
+      </section>
+
+      <div class="wazwan-quote">
+        <p>
+          "To be invited to a Wazwan is to be welcomed into someone's heart. The feast is not
+          cooked, it is composed like music."
+        </p>
+        <span>A Kashmiri elder, Srinagar</span>
+      </div>
+
+      <section id="tips" class="page-shell section-y">
+        <div class="wazwan-section-header">
+          <span class="wazwan-tag">Visitor Guide</span>
+          <h2>How to Experience Wazwan</h2>
+          <p>Everything you should know before you sit at the trami.</p>
+        </div>
+        <div class="tips-grid" data-home-tips></div>
+      </section>
+
+      <section class="plan-strip">
+        <div class="page-shell">
+          <div class="plan-panel">
+            <div>
+              <p class="wazwan-tag" style="margin: 0 0 0.75rem;">Plan Your Visit</p>
+              <h2>Explore the full app experience</h2>
+              <p>
+                Browse all dishes, discover every restaurant listing, save favorites, and build
+                your Kashmir food trail.
+              </p>
+            </div>
+            <div class="plan-actions">
+              <a href="./dishes.html" class="wazwan-btn-primary">View all dishes</a>
+              <a href="./restaurants.html" class="wazwan-btn-ghost">View all restaurants -&gt;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="page-shell footer-row">
+          <div>WazwanWay static website mirror</div>
+          <div>Built from the current public app experience for GitHub Pages use.</div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="modal" data-modal>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-close-modal>X</button>
+        <img class="modal-image" data-modal-image src="" alt="">
+        <div class="modal-body">
+          <div class="card-meta" data-modal-badges></div>
+          <h3 data-modal-title></h3>
+          <p class="modal-copy" data-modal-summary></p>
+          <div class="modal-grid" data-modal-boxes></div>
+          <div class="modal-actions" data-modal-actions></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
